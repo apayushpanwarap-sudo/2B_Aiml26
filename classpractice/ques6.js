@@ -73,7 +73,7 @@ let patient1 = new Patient(
     201,
     "Dhruv",
     20,
-    "Fever",
+    "Fe",
     101
 );
 

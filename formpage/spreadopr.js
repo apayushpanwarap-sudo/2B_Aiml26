@@ -24,16 +24,24 @@ let c=[60,...a,70,...b]
 // };
 // console.log(data.name);
 // console.log(data.rollNumber);
-let f="firstName";
-let l="lastName";
-let data={
-    [f]: "Ayush",
-    [l]: "Panwar",
-    show(){
-        console.log(this.firstName+" "+this.lastName)
-    }
+// let f="firstName";
+// let l="lastName";
+// let data={
+//     [f]: "Ayush",
+//     [l]: "Panwar",
+//     show(){
+//         console.log(this.firstName+" "+this.lastName)
+//     }
 
-};
-console.log(data.firstName);
-console.log(data.lastName);
-data.show();
+// };
+// console.log(data.firstName);
+// console.log(data.lastName);
+// data.show();
+let data=["ayush",101,201002,"ghaziabad"]
+let name=data[0];
+let roll=data[1];
+let pmc=data[2];
+let city=data[3];
+let [name,roll,pmc,city]=data;
+console.log(name);
+console.log(roll);
